@@ -139203,3 +139203,203 @@ ts,provider,player,position,team,stat,line,over_mult
 2026-11-29T20:07:35.192Z,sleeper,Travis Kelce,TE,KC,fantasy_pts,10.8,1.78
 2026-11-29T20:07:35.192Z,sleeper,Patrick Mahomes,QB,KC,fantasy_pts,17,1.78
 2026-11-29T20:07:35.192Z,sleeper,Kyren Williams,RB,LAR,fantasy_pts,12.2,1.79
+2026-11-29T22:12:53.015Z,sleeper,Tre Tucker,WR,LV,longest_reception,16.5,1.74
+2026-11-29T22:12:53.015Z,sleeper,Tre Tucker,WR,LV,rec_yds,31.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Tre Tucker,WR,LV,receptions,2.5,1.93
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,longest_reception,12.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,longest_rush,8.5,1.69
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,rec_yds,22.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,receptions,2.5,1.53
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,rush_rec_yds,46.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,rush_att,5.5,1.86
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,rush_yds,18.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Jack Bech,WR,LV,longest_reception,13.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Jack Bech,WR,LV,rec_yds,26.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Jack Bech,WR,LV,receptions,2.5,1.52
+2026-11-29T22:12:53.015Z,sleeper,Harold Fannin Jr.,TE,CLE,anytime_touchdowns,0.5,2.46
+2026-11-29T22:12:53.015Z,sleeper,Harold Fannin Jr.,TE,CLE,longest_reception,19.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Harold Fannin Jr.,TE,CLE,rec_yds,49.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Harold Fannin Jr.,TE,CLE,receptions,4.5,1.73
+2026-11-29T22:12:53.015Z,sleeper,Quinshon Judkins,RB,CLE,anytime_touchdowns,0.5,1.97
+2026-11-29T22:12:53.015Z,sleeper,Quinshon Judkins,RB,CLE,longest_rush,13.5,1.82
+2026-11-29T22:12:53.015Z,sleeper,Quinshon Judkins,RB,CLE,rec_yds,7.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Quinshon Judkins,RB,CLE,receptions,1.5,2.04
+2026-11-29T22:12:53.015Z,sleeper,Quinshon Judkins,RB,CLE,rush_rec_yds,72.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Quinshon Judkins,RB,CLE,rush_att,16.5,1.91
+2026-11-29T22:12:53.015Z,sleeper,Quinshon Judkins,RB,CLE,rush_yds,61.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,anytime_touchdowns,0.5,2.51
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,longest_reception,14.5,1.74
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,longest_rush,11.5,1.83
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,rec_yds,30.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,receptions,3.5,1.73
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,rush_rec_yds,79.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,rush_att,12.5,1.87
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,rush_yds,43.5,1.8
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,interceptions,0.5,1.62
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,longest_passing_completion,29.5,1.81
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,longest_rush,8.5,1.69
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,pass_completions,16.5,1.82
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,pass_rush_yds,204.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,pass_att,30.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,pass_td,0.5,1.43
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,pass_yds,185.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,rush_att,4.5,2.01
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,rush_yds,16.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,KC Concepcion Jr.,WR,CLE,anytime_touchdowns,0.5,2.68
+2026-11-29T22:12:53.015Z,sleeper,KC Concepcion Jr.,WR,CLE,longest_reception,19.5,1.81
+2026-11-29T22:12:53.015Z,sleeper,KC Concepcion Jr.,WR,CLE,rec_yds,44.5,1.76
+2026-11-29T22:12:53.015Z,sleeper,KC Concepcion Jr.,WR,CLE,receptions,3.5,1.56
+2026-11-29T22:12:53.015Z,sleeper,Mike Washington Jr.,RB,LV,longest_rush,11.5,1.85
+2026-11-29T22:12:53.015Z,sleeper,Mike Washington Jr.,RB,LV,rush_att,9.5,1.85
+2026-11-29T22:12:53.015Z,sleeper,Mike Washington Jr.,RB,LV,rush_yds,30.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,interceptions,0.5,1.9
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,longest_passing_completion,34.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,longest_rush,10.5,1.73
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,pass_completions,18.5,1.88
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,pass_rush_yds,236.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,pass_att,30.5,1.86
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,pass_td,1.5,2.14
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,pass_yds,206.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,rush_att,5.5,1.58
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,rush_yds,25.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Jerry Jeudy,WR,CLE,longest_reception,16.5,1.74
+2026-11-29T22:12:53.015Z,sleeper,Jerry Jeudy,WR,CLE,rec_yds,28.5,1.76
+2026-11-29T22:12:53.015Z,sleeper,Jerry Jeudy,WR,CLE,receptions,2.5,1.87
+2026-11-29T22:12:53.015Z,sleeper,Jalen Nailor,WR,LV,longest_reception,10.5,1.72
+2026-11-29T22:12:53.015Z,sleeper,Jalen Nailor,WR,LV,rec_yds,14.5,1.81
+2026-11-29T22:12:53.015Z,sleeper,Jalen Nailor,WR,LV,receptions,1.5,2.1
+2026-11-29T22:12:53.015Z,sleeper,Michael Mayer,TE,LV,longest_reception,13.5,1.71
+2026-11-29T22:12:53.015Z,sleeper,Michael Mayer,TE,LV,rec_yds,26.5,1.8
+2026-11-29T22:12:53.015Z,sleeper,Michael Mayer,TE,LV,receptions,2.5,1.63
+2026-11-29T22:12:53.015Z,sleeper,Tre Tucker,WR,LV,fantasy_pts,6,1.79
+2026-11-29T22:12:53.015Z,sleeper,Tre Tucker,WR,LV,receiving_targets,4.5,1.7
+2026-11-29T22:12:53.015Z,sleeper,Tre Tucker,WR,LV,receiving_yards_after_catch,9.5,1.68
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,fantasy_pts,8,1.78
+2026-11-29T22:12:53.015Z,sleeper,Dylan Sampson,RB,CLE,receiving_targets,3.5,1.69
+2026-11-29T22:12:53.015Z,sleeper,Jack Bech,WR,LV,fantasy_pts,6.1,1.77
+2026-11-29T22:12:53.015Z,sleeper,Harold Fannin Jr.,TE,CLE,fantasy_pts,11.4,1.78
+2026-11-29T22:12:53.015Z,sleeper,Harold Fannin Jr.,TE,CLE,receiving_yards_after_catch,23.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Quinshon Judkins,RB,CLE,fantasy_pts,11.3,1.79
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,fantasy_pts,13.2,1.78
+2026-11-29T22:12:53.015Z,sleeper,Ashton Jeanty,RB,LV,receiving_targets,5.5,1.89
+2026-11-29T22:12:53.015Z,sleeper,Fernando Mendoza,QB,LV,fantasy_pts,12.6,1.78
+2026-11-29T22:12:53.015Z,sleeper,KC Concepcion Jr.,WR,CLE,fantasy_pts,9.8,1.78
+2026-11-29T22:12:53.015Z,sleeper,Deshaun Watson,QB,CLE,fantasy_pts,16.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Jerry Jeudy,WR,CLE,fantasy_pts,6,1.78
+2026-11-29T22:12:53.015Z,sleeper,Jerry Jeudy,WR,CLE,receiving_targets,3.5,1.94
+2026-11-29T22:12:53.015Z,sleeper,Jalen Nailor,WR,LV,fantasy_pts,3,1.79
+2026-11-29T22:12:53.015Z,sleeper,Michael Mayer,TE,LV,fantasy_pts,6.1,1.77
+2026-11-29T22:12:53.015Z,sleeper,Michael Mayer,TE,LV,receiving_yards_after_catch,11.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,anytime_touchdowns,0.5,1.66
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,longest_reception,9.5,1.87
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,longest_rush,15.5,1.73
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,rec_yds,16.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,receptions,2.5,1.56
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,rush_rec_yds,103.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,rush_att,18.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,rush_yds,81.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Jalen Coker,WR,CAR,anytime_touchdowns,0.5,3.22
+2026-11-29T22:12:53.015Z,sleeper,Jalen Coker,WR,CAR,longest_reception,19.5,1.76
+2026-11-29T22:12:53.015Z,sleeper,Jalen Coker,WR,CAR,rec_yds,44.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Jalen Coker,WR,CAR,receptions,3.5,1.76
+2026-11-29T22:12:53.015Z,sleeper,Mitchell Evans,TE,CAR,longest_reception,8.5,1.82
+2026-11-29T22:12:53.015Z,sleeper,Mitchell Evans,TE,CAR,rec_yds,10.5,1.8
+2026-11-29T22:12:53.015Z,sleeper,Mitchell Evans,TE,CAR,receptions,1.5,2.19
+2026-11-29T22:12:53.015Z,sleeper,Tez Johnson,WR,TB,longest_reception,10.5,1.74
+2026-11-29T22:12:53.015Z,sleeper,Tez Johnson,WR,TB,rec_yds,11.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Tez Johnson,WR,TB,receptions,1.5,2.37
+2026-11-29T22:12:53.015Z,sleeper,Emeka Egbuka,WR,TB,anytime_touchdowns,0.5,2.55
+2026-11-29T22:12:53.015Z,sleeper,Emeka Egbuka,WR,TB,longest_reception,17.5,1.82
+2026-11-29T22:12:53.015Z,sleeper,Emeka Egbuka,WR,TB,rec_yds,36.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Emeka Egbuka,WR,TB,receptions,3.5,1.83
+2026-11-29T22:12:53.015Z,sleeper,Tetairoa McMillan,WR,CAR,anytime_touchdowns,0.5,2.53
+2026-11-29T22:12:53.015Z,sleeper,Tetairoa McMillan,WR,CAR,longest_reception,20.5,1.76
+2026-11-29T22:12:53.015Z,sleeper,Tetairoa McMillan,WR,CAR,rec_yds,55.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Tetairoa McMillan,WR,CAR,receptions,4.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Ted Hurst III,WR,TB,longest_reception,15.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Ted Hurst III,WR,TB,rec_yds,24.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Ted Hurst III,WR,TB,receptions,2.5,2.25
+2026-11-29T22:12:53.015Z,sleeper,Darren Waller,TE,CAR,longest_reception,15.5,1.83
+2026-11-29T22:12:53.015Z,sleeper,Darren Waller,TE,CAR,rec_yds,27.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Darren Waller,TE,CAR,receptions,2.5,1.87
+2026-11-29T22:12:53.015Z,sleeper,Chris Godwin Jr.,WR,TB,longest_reception,12.5,1.73
+2026-11-29T22:12:53.015Z,sleeper,Chris Godwin Jr.,WR,TB,rec_yds,22.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Chris Godwin Jr.,WR,TB,receptions,2.5,1.71
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,interceptions,0.5,1.81
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,longest_passing_completion,33.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,longest_rush,9.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,pass_completions,18.5,1.69
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,pass_rush_yds,221.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,pass_att,29.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,pass_td,1.5,1.92
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,pass_yds,202.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,rush_att,3.5,2
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,rush_yds,15.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,anytime_touchdowns,0.5,3.36
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,longest_reception,9.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,longest_rush,9.5,1.91
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,rec_yds,15.5,1.76
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,receptions,2.5,2
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,rush_rec_yds,42.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,rush_att,5.5,1.73
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,rush_yds,22.5,1.81
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,anytime_touchdowns,0.5,1.83
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,longest_reception,9.5,1.84
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,longest_rush,15.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,rec_yds,18.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,receptions,2.5,1.6
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,rush_rec_yds,88.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,rush_att,16.5,1.9
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,rush_yds,65.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Tommy Tremble,TE,CAR,longest_reception,12.5,1.8
+2026-11-29T22:12:53.015Z,sleeper,Tommy Tremble,TE,CAR,rec_yds,21.5,1.8
+2026-11-29T22:12:53.015Z,sleeper,Tommy Tremble,TE,CAR,receptions,2.5,2.07
+2026-11-29T22:12:53.015Z,sleeper,Cade Otton,TE,TB,longest_reception,13.5,1.72
+2026-11-29T22:12:53.015Z,sleeper,Cade Otton,TE,TB,rec_yds,25.5,1.79
+2026-11-29T22:12:53.015Z,sleeper,Cade Otton,TE,TB,receptions,2.5,1.67
+2026-11-29T22:12:53.015Z,sleeper,John Metchie III,WR,CAR,rec_yds,7.5,1.76
+2026-11-29T22:12:53.015Z,sleeper,John Metchie III,WR,CAR,receptions,1.5,2.22
+2026-11-29T22:12:53.015Z,sleeper,Bryce Young,QB,CAR,interceptions,0.5,1.8
+2026-11-29T22:12:53.015Z,sleeper,Bryce Young,QB,CAR,longest_passing_completion,34.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Bryce Young,QB,CAR,pass_completions,20.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Bryce Young,QB,CAR,pass_att,33.5,1.74
+2026-11-29T22:12:53.015Z,sleeper,Bryce Young,QB,CAR,pass_td,1.5,1.95
+2026-11-29T22:12:53.015Z,sleeper,Bryce Young,QB,CAR,pass_yds,234.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,fantasy_pts,17.3,1.78
+2026-11-29T22:12:53.015Z,sleeper,Bucky Irving,RB,TB,receiving_targets,3.5,1.87
+2026-11-29T22:12:53.015Z,sleeper,Jalen Coker,WR,CAR,fantasy_pts,8.9,1.77
+2026-11-29T22:12:53.015Z,sleeper,Jalen Coker,WR,CAR,receiving_targets,5.5,1.89
+2026-11-29T22:12:53.015Z,sleeper,Jalen Coker,WR,CAR,receiving_yards_after_catch,10.5,1.75
+2026-11-29T22:12:53.015Z,sleeper,Mitchell Evans,TE,CAR,fantasy_pts,2.5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Tez Johnson,WR,TB,fantasy_pts,2.7,1.79
+2026-11-29T22:12:53.015Z,sleeper,Tez Johnson,WR,TB,receiving_targets,2.5,2.07
+2026-11-29T22:12:53.015Z,sleeper,Emeka Egbuka,WR,TB,fantasy_pts,8.9,1.79
+2026-11-29T22:12:53.015Z,sleeper,Emeka Egbuka,WR,TB,receiving_targets,6.5,1.87
+2026-11-29T22:12:53.015Z,sleeper,Emeka Egbuka,WR,TB,receiving_yards_after_catch,14.5,1.73
+2026-11-29T22:12:53.015Z,sleeper,Tetairoa McMillan,WR,CAR,fantasy_pts,11.8,1.78
+2026-11-29T22:12:53.015Z,sleeper,Tetairoa McMillan,WR,CAR,receiving_targets,7.5,1.68
+2026-11-29T22:12:53.015Z,sleeper,Tetairoa McMillan,WR,CAR,receiving_yards_after_catch,13.5,1.73
+2026-11-29T22:12:53.015Z,sleeper,Ted Hurst III,WR,TB,fantasy_pts,5.1,1.78
+2026-11-29T22:12:53.015Z,sleeper,Ted Hurst III,WR,TB,receiving_targets,3.5,1.8
+2026-11-29T22:12:53.015Z,sleeper,Darren Waller,TE,CAR,fantasy_pts,6,1.79
+2026-11-29T22:12:53.015Z,sleeper,Darren Waller,TE,CAR,receiving_targets,3.5,1.64
+2026-11-29T22:12:53.015Z,sleeper,Darren Waller,TE,CAR,receiving_yards_after_catch,8.5,1.72
+2026-11-29T22:12:53.015Z,sleeper,Chris Godwin Jr.,WR,TB,fantasy_pts,5.5,1.78
+2026-11-29T22:12:53.015Z,sleeper,Chris Godwin Jr.,WR,TB,receiving_targets,3.5,1.72
+2026-11-29T22:12:53.015Z,sleeper,Baker Mayfield,QB,TB,fantasy_pts,15.7,1.79
+2026-11-29T22:12:53.015Z,sleeper,Kenny Gainwell,RB,TB,fantasy_pts,7.3,1.79
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,fantasy_pts,14.9,1.79
+2026-11-29T22:12:53.015Z,sleeper,Chuba Hubbard,RB,CAR,receiving_targets,3.5,1.74
+2026-11-29T22:12:53.015Z,sleeper,Tommy Tremble,TE,CAR,fantasy_pts,5,1.77
+2026-11-29T22:12:53.015Z,sleeper,Tommy Tremble,TE,CAR,receiving_targets,3.5,1.88
+2026-11-29T22:12:53.015Z,sleeper,Cade Otton,TE,TB,fantasy_pts,6.1,1.79
+2026-11-29T22:12:53.015Z,sleeper,Cade Otton,TE,TB,receiving_targets,4.5,1.83
+2026-11-29T22:12:53.015Z,sleeper,John Metchie III,WR,CAR,fantasy_pts,2.2,1.78
+2026-11-29T22:12:53.015Z,sleeper,John Metchie III,WR,CAR,receiving_targets,1.5,1.55
+2026-11-29T22:12:53.015Z,sleeper,Bryce Young,QB,CAR,fantasy_pts,15.6,1.77
+2026-11-29T22:12:53.015Z,sleeper,Rashee Rice,WR,KC,fantasy_pts,10,1.78
+2026-11-29T22:12:53.015Z,sleeper,Blake Corum,RB,LAR,fantasy_pts,14.9,1.77
+2026-11-29T22:12:53.015Z,sleeper,Konata Mumpfield,WR,LAR,fantasy_pts,10.1,1.78
+2026-11-29T22:12:53.015Z,sleeper,Travis Kelce,TE,KC,fantasy_pts,10.8,1.78
+2026-11-29T22:12:53.015Z,sleeper,Patrick Mahomes,QB,KC,fantasy_pts,17,1.78
+2026-11-29T22:12:53.015Z,sleeper,Kyren Williams,RB,LAR,fantasy_pts,12.2,1.79
