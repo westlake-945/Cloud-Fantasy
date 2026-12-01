@@ -139571,3 +139571,211 @@ ts,provider,player,position,team,stat,line,over_mult
 2026-11-30T07:03:08.896Z,sleeper,Noah Gray,TE,KC,fantasy_pts,3.7,1.79
 2026-11-30T07:03:08.896Z,sleeper,Kyren Williams,RB,LAR,fantasy_pts,11.8,1.78
 2026-11-30T07:03:08.896Z,sleeper,Josh Downs,WR,KC,fantasy_pts,7.4,1.78
+2026-12-01T01:27:04.489Z,sleeper,Rashee Rice,WR,KC,anytime_touchdowns,0.5,2.89
+2026-12-01T01:27:04.489Z,sleeper,Rashee Rice,WR,KC,longest_reception,19.5,1.76
+2026-12-01T01:27:04.489Z,sleeper,Rashee Rice,WR,KC,rec_yds,46.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Rashee Rice,WR,KC,receptions,4.5,2.04
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,anytime_touchdowns,0.5,1.82
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,longest_reception,9.5,1.84
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,longest_rush,15.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,rec_yds,15.5,1.82
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,receptions,2.5,2.13
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,rush_rec_yds,92.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,rush_att,15.5,1.69
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,rush_yds,73.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Xavier Worthy,WR,KC,longest_reception,12.5,1.83
+2026-12-01T01:27:04.489Z,sleeper,Xavier Worthy,WR,KC,rec_yds,19.5,1.77
+2026-12-01T01:27:04.489Z,sleeper,Xavier Worthy,WR,KC,receptions,2.5,2.07
+2026-12-01T01:27:04.489Z,sleeper,Konata Mumpfield,WR,LAR,anytime_touchdowns,0.5,3.33
+2026-12-01T01:27:04.489Z,sleeper,Konata Mumpfield,WR,LAR,longest_reception,20.5,1.8
+2026-12-01T01:27:04.489Z,sleeper,Konata Mumpfield,WR,LAR,rec_yds,50.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Konata Mumpfield,WR,LAR,receptions,4.5,1.96
+2026-12-01T01:27:04.489Z,sleeper,CJ Daniels,WR,LAR,longest_reception,11.5,1.83
+2026-12-01T01:27:04.489Z,sleeper,CJ Daniels,WR,LAR,rec_yds,14.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,CJ Daniels,WR,LAR,receptions,1.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Emmett Johnson,RB,KC,longest_reception,9.5,1.84
+2026-12-01T01:27:04.489Z,sleeper,Emmett Johnson,RB,KC,rec_yds,14.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Emmett Johnson,RB,KC,receptions,2.5,2.18
+2026-12-01T01:27:04.489Z,sleeper,Emmett Johnson,RB,KC,rush_rec_yds,38.5,1.76
+2026-12-01T01:27:04.489Z,sleeper,Emmett Johnson,RB,KC,rush_att,6.5,1.73
+2026-12-01T01:27:04.489Z,sleeper,Travis Kelce,TE,KC,anytime_touchdowns,0.5,2.75
+2026-12-01T01:27:04.489Z,sleeper,Travis Kelce,TE,KC,longest_reception,21.5,1.83
+2026-12-01T01:27:04.489Z,sleeper,Travis Kelce,TE,KC,rec_yds,51.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Travis Kelce,TE,KC,receptions,4.5,1.99
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,interceptions,0.5,1.95
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,longest_passing_completion,36.5,1.75
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,pass_completions,21.5,1.75
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,pass_rush_yds,260.5,1.77
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,pass_att,33.5,1.82
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,pass_td,1.5,1.88
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,pass_yds,248.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,rush_yds,10.5,1.81
+2026-12-01T01:27:04.489Z,sleeper,Matthew Stafford,QB,LAR,interceptions,0.5,1.73
+2026-12-01T01:27:04.489Z,sleeper,Matthew Stafford,QB,LAR,longest_passing_completion,32.5,1.75
+2026-12-01T01:27:04.489Z,sleeper,Matthew Stafford,QB,LAR,pass_completions,20.5,1.84
+2026-12-01T01:27:04.489Z,sleeper,Matthew Stafford,QB,LAR,pass_att,31.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Matthew Stafford,QB,LAR,pass_td,1.5,2.47
+2026-12-01T01:27:04.489Z,sleeper,Matthew Stafford,QB,LAR,pass_yds,208.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Colby Parkinson,TE,LAR,anytime_touchdowns,0.5,3.43
+2026-12-01T01:27:04.489Z,sleeper,Tutu Atwell,WR,LAR,longest_reception,11.5,1.83
+2026-12-01T01:27:04.489Z,sleeper,Tutu Atwell,WR,LAR,rec_yds,13.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Tutu Atwell,WR,LAR,receptions,1.5,2.19
+2026-12-01T01:27:04.489Z,sleeper,Noah Gray,TE,KC,longest_reception,10.5,1.82
+2026-12-01T01:27:04.489Z,sleeper,Noah Gray,TE,KC,rec_yds,14.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Noah Gray,TE,KC,receptions,1.5,1.61
+2026-12-01T01:27:04.489Z,sleeper,Kyren Williams,RB,LAR,anytime_touchdowns,0.5,2.22
+2026-12-01T01:27:04.489Z,sleeper,Kyren Williams,RB,LAR,longest_rush,11.5,1.82
+2026-12-01T01:27:04.489Z,sleeper,Kyren Williams,RB,LAR,rec_yds,18.5,1.8
+2026-12-01T01:27:04.489Z,sleeper,Kyren Williams,RB,LAR,receptions,3.5,1.94
+2026-12-01T01:27:04.489Z,sleeper,Kyren Williams,RB,LAR,rush_rec_yds,63.5,1.8
+2026-12-01T01:27:04.489Z,sleeper,Kyren Williams,RB,LAR,rush_att,10.5,1.76
+2026-12-01T01:27:04.489Z,sleeper,Kyren Williams,RB,LAR,rush_yds,40.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Kenneth Walker III,RB,KC,anytime_touchdowns,0.5,1.81
+2026-12-01T01:27:04.489Z,sleeper,Kenneth Walker III,RB,KC,longest_reception,9.5,1.81
+2026-12-01T01:27:04.489Z,sleeper,Kenneth Walker III,RB,KC,rec_yds,17.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Kenneth Walker III,RB,KC,receptions,2.5,1.69
+2026-12-01T01:27:04.489Z,sleeper,Kenneth Walker III,RB,KC,rush_rec_yds,88.5,1.77
+2026-12-01T01:27:04.489Z,sleeper,Kenneth Walker III,RB,KC,rush_att,15.5,1.81
+2026-12-01T01:27:04.489Z,sleeper,Kenneth Walker III,RB,KC,rush_yds,67.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Josh Downs,WR,KC,anytime_touchdowns,0.5,3.31
+2026-12-01T01:27:04.489Z,sleeper,Josh Downs,WR,KC,longest_reception,17.5,1.83
+2026-12-01T01:27:04.489Z,sleeper,Josh Downs,WR,KC,rec_yds,34.5,1.77
+2026-12-01T01:27:04.489Z,sleeper,Josh Downs,WR,KC,receptions,3.5,2.04
+2026-12-01T01:27:04.489Z,sleeper,Rashee Rice,WR,KC,fantasy_pts,10,1.77
+2026-12-01T01:27:04.489Z,sleeper,Blake Corum,RB,LAR,fantasy_pts,14.8,1.78
+2026-12-01T01:27:04.489Z,sleeper,Xavier Worthy,WR,KC,fantasy_pts,4.6,1.79
+2026-12-01T01:27:04.489Z,sleeper,Konata Mumpfield,WR,LAR,fantasy_pts,10.2,1.78
+2026-12-01T01:27:04.489Z,sleeper,CJ Daniels,WR,LAR,fantasy_pts,3.3,1.77
+2026-12-01T01:27:04.489Z,sleeper,Emmett Johnson,RB,KC,fantasy_pts,7.2,1.78
+2026-12-01T01:27:04.489Z,sleeper,Travis Kelce,TE,KC,fantasy_pts,11.1,1.79
+2026-12-01T01:27:04.489Z,sleeper,Patrick Mahomes,QB,KC,fantasy_pts,17.1,1.78
+2026-12-01T01:27:04.489Z,sleeper,Tutu Atwell,WR,LAR,fantasy_pts,2.8,1.8
+2026-12-01T01:27:04.489Z,sleeper,Noah Gray,TE,KC,fantasy_pts,3.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Kyren Williams,RB,LAR,fantasy_pts,11.9,1.78
+2026-12-01T01:27:04.489Z,sleeper,Kenneth Walker III,RB,KC,fantasy_pts,15.3,1.77
+2026-12-01T01:27:04.489Z,sleeper,Josh Downs,WR,KC,fantasy_pts,7.6,1.78
+2026-12-01T01:27:04.489Z,sleeper,Joe Milton,QB,PHI,anytime_touchdowns,0.5,2.69
+2026-12-01T01:27:04.489Z,sleeper,DeVonta Smith,WR,PHI,anytime_touchdowns,0.5,2.24
+2026-12-01T01:27:04.489Z,sleeper,Trey McBride,TE,ARI,anytime_touchdowns,0.5,2.52
+2026-12-01T01:27:04.489Z,sleeper,Sam LaPorta,TE,DET,anytime_touchdowns,0.5,2.61
+2026-12-01T01:27:04.489Z,sleeper,Amon-Ra St. Brown,WR,DET,anytime_touchdowns,0.5,1.64
+2026-12-01T01:27:04.489Z,sleeper,Kyle Pitts Sr.,TE,ATL,anytime_touchdowns,0.5,3.4
+2026-12-01T01:27:04.489Z,sleeper,Jameson Williams,WR,DET,anytime_touchdowns,0.5,2.31
+2026-12-01T01:27:04.489Z,sleeper,Jahmyr Gibbs,RB,DET,anytime_touchdowns,0.5,1.26
+2026-12-01T01:27:04.489Z,sleeper,Bijan Robinson,RB,ATL,anytime_touchdowns,0.5,1.44
+2026-12-01T01:27:04.489Z,sleeper,Michael Penix Jr.,QB,ATL,fantasy_pts,15.6,1.77
+2026-12-01T01:27:04.489Z,sleeper,Amon-Ra St. Brown,WR,DET,fantasy_pts,19.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Drake London,WR,ATL,fantasy_pts,18.2,1.78
+2026-12-01T01:27:04.489Z,sleeper,Jameson Williams,WR,DET,fantasy_pts,11.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Jahmyr Gibbs,RB,DET,fantasy_pts,26.4,1.79
+2026-12-01T01:27:04.489Z,sleeper,Bijan Robinson,RB,ATL,fantasy_pts,21.7,1.78
+2026-12-01T01:27:04.489Z,sleeper,Chris Rodriguez Jr.,RB,JAX,anytime_touchdowns,0.5,1.82
+2026-12-01T01:27:04.489Z,sleeper,Caleb Williams,QB,CHI,pass_td,1.5,1.73
+2026-12-01T01:27:04.489Z,sleeper,Rome Odunze,WR,CHI,anytime_touchdowns,0.5,2.5
+2026-12-01T01:27:04.489Z,sleeper,Luther Burden III,WR,CHI,anytime_touchdowns,0.5,2.64
+2026-12-01T01:27:04.489Z,sleeper,Kyle Monangai,RB,CHI,anytime_touchdowns,0.5,2.18
+2026-12-01T01:27:04.489Z,sleeper,Jakobi Meyers,WR,JAX,anytime_touchdowns,0.5,2.4
+2026-12-01T01:27:04.489Z,sleeper,D'Andre Swift,RB,CHI,anytime_touchdowns,0.5,1.82
+2026-12-01T01:27:04.489Z,sleeper,Caleb Williams,QB,CHI,fantasy_pts,18.4,1.78
+2026-12-01T01:27:04.489Z,sleeper,Rome Odunze,WR,CHI,fantasy_pts,11.1,1.79
+2026-12-01T01:27:04.489Z,sleeper,Luther Burden III,WR,CHI,fantasy_pts,12.7,1.78
+2026-12-01T01:27:04.489Z,sleeper,Kalif Raymond,WR,CHI,fantasy_pts,5.8,1.79
+2026-12-01T01:27:04.489Z,sleeper,Jakobi Meyers,WR,JAX,fantasy_pts,14.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,D'Andre Swift,RB,CHI,fantasy_pts,13.3,1.79
+2026-12-01T01:27:04.489Z,sleeper,Trevor Lawrence,QB,JAX,fantasy_pts,17.1,1.78
+2026-12-01T01:27:04.489Z,sleeper,Harold Fannin Jr.,TE,CLE,anytime_touchdowns,0.5,2.79
+2026-12-01T01:27:04.489Z,sleeper,Quinshon Judkins,RB,CLE,anytime_touchdowns,0.5,2.31
+2026-12-01T01:27:04.489Z,sleeper,KC Concepcion Jr.,WR,CLE,anytime_touchdowns,0.5,2.94
+2026-12-01T01:27:04.489Z,sleeper,Samaje Perine,RB,CIN,anytime_touchdowns,0.5,2.38
+2026-12-01T01:27:04.489Z,sleeper,Mike Gesicki,TE,CIN,anytime_touchdowns,0.5,2.98
+2026-12-01T01:27:04.489Z,sleeper,Tee Higgins,WR,CIN,anytime_touchdowns,0.5,2.21
+2026-12-01T01:27:04.489Z,sleeper,Ja'Marr Chase,WR,CIN,anytime_touchdowns,0.5,1.8
+2026-12-01T01:27:04.489Z,sleeper,Chase Brown,RB,CIN,anytime_touchdowns,0.5,2.05
+2026-12-01T01:27:04.489Z,sleeper,KC Concepcion Jr.,WR,CLE,fantasy_pts,10.2,1.78
+2026-12-01T01:27:04.489Z,sleeper,Samaje Perine,RB,CIN,fantasy_pts,7.4,1.78
+2026-12-01T01:27:04.489Z,sleeper,Joe Burrow,QB,CIN,fantasy_pts,20.5,1.77
+2026-12-01T01:27:04.489Z,sleeper,Tee Higgins,WR,CIN,fantasy_pts,14.6,1.77
+2026-12-01T01:27:04.489Z,sleeper,Ja'Marr Chase,WR,CIN,fantasy_pts,21.1,1.77
+2026-12-01T01:27:04.489Z,sleeper,Chase Brown,RB,CIN,fantasy_pts,13.6,1.78
+2026-12-01T01:27:04.489Z,sleeper,Ollie Gordon II,RB,MIA,anytime_touchdowns,0.5,2.75
+2026-12-01T01:27:04.489Z,sleeper,Jonah Coleman,RB,DEN,anytime_touchdowns,0.5,1.53
+2026-12-01T01:27:04.489Z,sleeper,Jaylen Waddle,WR,DEN,anytime_touchdowns,0.5,2.57
+2026-12-01T01:27:04.489Z,sleeper,Dalton Kincaid,TE,BUF,anytime_touchdowns,0.5,3.36
+2026-12-01T01:27:04.489Z,sleeper,DJ Moore,WR,BUF,anytime_touchdowns,0.5,2.57
+2026-12-01T01:27:04.489Z,sleeper,Josh Allen,QB,BUF,anytime_touchdowns,0.5,1.59
+2026-12-01T01:27:04.489Z,sleeper,Rhamondre Stevenson,RB,NE,anytime_touchdowns,0.5,1.97
+2026-12-01T01:27:04.489Z,sleeper,Khalil Shakir,WR,BUF,anytime_touchdowns,0.5,2.98
+2026-12-01T01:27:04.489Z,sleeper,James Cook III,RB,BUF,anytime_touchdowns,0.5,1.55
+2026-12-01T01:27:04.489Z,sleeper,Hunter Henry,TE,NE,fantasy_pts,5.6,1.79
+2026-12-01T01:27:04.489Z,sleeper,DJ Moore,WR,BUF,fantasy_pts,10.2,1.79
+2026-12-01T01:27:04.489Z,sleeper,Josh Allen,QB,BUF,fantasy_pts,22.5,1.77
+2026-12-01T01:27:04.489Z,sleeper,Dawson Knox,TE,BUF,fantasy_pts,3.2,1.78
+2026-12-01T01:27:04.489Z,sleeper,Matthew Golden,WR,GB,anytime_touchdowns,0.5,2.1
+2026-12-01T01:27:04.489Z,sleeper,Jordyn Tyson,WR,NO,anytime_touchdowns,0.5,3.43
+2026-12-01T01:27:04.489Z,sleeper,Josh Jacobs,RB,GB,anytime_touchdowns,0.5,1.64
+2026-12-01T01:27:04.489Z,sleeper,Travis Etienne Jr.,RB,NO,anytime_touchdowns,0.5,2.45
+2026-12-01T01:27:04.489Z,sleeper,Chris Olave,WR,NO,anytime_touchdowns,0.5,2.49
+2026-12-01T01:27:04.489Z,sleeper,Christian Watson,WR,GB,anytime_touchdowns,0.5,2.1
+2026-12-01T01:27:04.489Z,sleeper,Tucker Kraft,TE,GB,anytime_touchdowns,0.5,2.61
+2026-12-01T01:27:04.489Z,sleeper,Devaughn Vele,WR,NO,fantasy_pts,7.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Matthew Golden,WR,GB,fantasy_pts,15.8,1.78
+2026-12-01T01:27:04.489Z,sleeper,Tyler Shough,QB,NO,fantasy_pts,16.1,1.78
+2026-12-01T01:27:04.489Z,sleeper,Jordyn Tyson,WR,NO,fantasy_pts,9.1,1.78
+2026-12-01T01:27:04.489Z,sleeper,Chris Olave,WR,NO,fantasy_pts,13.3,1.79
+2026-12-01T01:27:04.489Z,sleeper,Christian Watson,WR,GB,fantasy_pts,14.3,1.78
+2026-12-01T01:27:04.489Z,sleeper,Tucker Kraft,TE,GB,fantasy_pts,10.1,1.78
+2026-12-01T01:27:04.489Z,sleeper,Malik Nabers,WR,NYG,anytime_touchdowns,0.5,2.61
+2026-12-01T01:27:04.489Z,sleeper,Cam Skattebo,RB,NYG,anytime_touchdowns,0.5,1.97
+2026-12-01T01:27:04.489Z,sleeper,Mike Evans,WR,SF,anytime_touchdowns,0.5,2.41
+2026-12-01T01:27:04.489Z,sleeper,Christian McCaffrey,RB,SF,anytime_touchdowns,0.5,1.42
+2026-12-01T01:27:04.489Z,sleeper,George Kittle,TE,SF,anytime_touchdowns,0.5,2.31
+2026-12-01T01:27:04.489Z,sleeper,Isaiah Likely,TE,NYG,anytime_touchdowns,0.5,3.06
+2026-12-01T01:27:04.489Z,sleeper,J.J. McCarthy,QB,NYG,fantasy_pts,14.3,1.78
+2026-12-01T01:27:04.489Z,sleeper,Darnell Mooney,WR,NYG,fantasy_pts,3.5,1.8
+2026-12-01T01:27:04.489Z,sleeper,Isaiah Likely,TE,NYG,fantasy_pts,10.7,1.78
+2026-12-01T01:27:04.489Z,sleeper,Xavier Hutchinson,WR,HOU,anytime_touchdowns,0.5,3.38
+2026-12-01T01:27:04.489Z,sleeper,Woody Marks,RB,HOU,anytime_touchdowns,0.5,2.93
+2026-12-01T01:27:04.489Z,sleeper,David Montgomery,RB,HOU,anytime_touchdowns,0.5,2.23
+2026-12-01T01:27:04.489Z,sleeper,Nico Collins,WR,HOU,anytime_touchdowns,0.5,2.33
+2026-12-01T01:27:04.489Z,sleeper,Jaylen Warren,RB,PIT,anytime_touchdowns,0.5,2.07
+2026-12-01T01:27:04.489Z,sleeper,Tank Dell,WR,HOU,anytime_touchdowns,0.5,3.38
+2026-12-01T01:27:04.489Z,sleeper,Jayden Daniels,QB,WAS,anytime_touchdowns,0.5,2.65
+2026-12-01T01:27:04.489Z,sleeper,Jacory Croskey-Merritt,RB,WAS,anytime_touchdowns,0.5,1.73
+2026-12-01T01:27:04.489Z,sleeper,Carnell Tate,WR,TEN,anytime_touchdowns,0.5,2.38
+2026-12-01T01:27:04.489Z,sleeper,Stefon Diggs,WR,WAS,anytime_touchdowns,0.5,2.13
+2026-12-01T01:27:04.489Z,sleeper,Tony Pollard,RB,TEN,anytime_touchdowns,0.5,1.69
+2026-12-01T01:27:04.489Z,sleeper,AJ Barner,TE,SEA,anytime_touchdowns,0.5,2.55
+2026-12-01T01:27:04.489Z,sleeper,AJ Barner,TE,SEA,rec_yds,25.5,1.8
+2026-12-01T01:27:04.489Z,sleeper,AJ Barner,TE,SEA,receptions,3.5,2.14
+2026-12-01T01:27:04.489Z,sleeper,Ryan Flournoy,WR,DAL,rec_yds,22.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Ryan Flournoy,WR,DAL,receptions,2.5,2.04
+2026-12-01T01:27:04.489Z,sleeper,Jadarian Price,RB,SEA,anytime_touchdowns,0.5,2.46
+2026-12-01T01:27:04.489Z,sleeper,Jadarian Price,RB,SEA,rush_yds,30.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Dak Prescott,QB,DAL,pass_td,1.5,1.87
+2026-12-01T01:27:04.489Z,sleeper,Dak Prescott,QB,DAL,pass_yds,256.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Cooper Kupp,WR,SEA,rec_yds,25.5,1.76
+2026-12-01T01:27:04.489Z,sleeper,Cooper Kupp,WR,SEA,receptions,2.5,1.92
+2026-12-01T01:27:04.489Z,sleeper,Sam Darnold,QB,SEA,pass_td,2.5,2.33
+2026-12-01T01:27:04.489Z,sleeper,Sam Darnold,QB,SEA,pass_yds,242.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,CeeDee Lamb,WR,DAL,anytime_touchdowns,0.5,1.97
+2026-12-01T01:27:04.489Z,sleeper,CeeDee Lamb,WR,DAL,rec_yds,82.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,CeeDee Lamb,WR,DAL,receptions,7.5,1.99
+2026-12-01T01:27:04.489Z,sleeper,Javonte Williams,RB,DAL,anytime_touchdowns,0.5,1.71
+2026-12-01T01:27:04.489Z,sleeper,Javonte Williams,RB,DAL,rush_yds,57.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,George Pickens,WR,DAL,anytime_touchdowns,0.5,2.29
+2026-12-01T01:27:04.489Z,sleeper,George Pickens,WR,DAL,rec_yds,64.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,George Pickens,WR,DAL,receptions,5.5,2.05
+2026-12-01T01:27:04.489Z,sleeper,Rashid Shaheed,WR,SEA,rec_yds,21.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Rashid Shaheed,WR,SEA,receptions,1.5,1.46
+2026-12-01T01:27:04.489Z,sleeper,Jaxon Smith-Njigba,WR,SEA,anytime_touchdowns,0.5,1.55
+2026-12-01T01:27:04.489Z,sleeper,Jaxon Smith-Njigba,WR,SEA,rec_yds,111.5,1.79
+2026-12-01T01:27:04.489Z,sleeper,Jaxon Smith-Njigba,WR,SEA,receptions,7.5,1.67
+2026-12-01T01:27:04.489Z,sleeper,Zach Charbonnet,RB,SEA,anytime_touchdowns,0.5,1.61
+2026-12-01T01:27:04.489Z,sleeper,Zach Charbonnet,RB,SEA,rush_yds,68.5,1.78
+2026-12-01T01:27:04.489Z,sleeper,AJ Barner,TE,SEA,fantasy_pts,7.3,1.79
+2026-12-01T01:27:04.489Z,sleeper,Ryan Flournoy,WR,DAL,fantasy_pts,5,1.78
+2026-12-01T01:27:04.489Z,sleeper,Cooper Kupp,WR,SEA,fantasy_pts,6,1.78
+2026-12-01T01:27:04.489Z,sleeper,CeeDee Lamb,WR,DAL,fantasy_pts,18.4,1.78
+2026-12-01T01:27:04.489Z,sleeper,George Pickens,WR,DAL,fantasy_pts,13.7,1.78
+2026-12-01T01:27:04.489Z,sleeper,Rashid Shaheed,WR,SEA,fantasy_pts,4.9,1.78
+2026-12-01T01:27:04.489Z,sleeper,Jaxon Smith-Njigba,WR,SEA,fantasy_pts,24,1.78
