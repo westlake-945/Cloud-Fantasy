@@ -154212,3 +154212,128 @@ ts,provider,player,position,team,stat,line,over_mult
 2026-12-14T05:48:37.221Z,sleeper,Deebo Samuel Sr.,WR,SF,fantasy_pts,9.8,1.79
 2026-12-14T05:48:37.221Z,sleeper,Justin Herbert,QB,LAC,fantasy_pts,15,1.78
 2026-12-14T05:48:37.221Z,sleeper,Brock Purdy,QB,SF,fantasy_pts,20.8,1.78
+2026-12-14T07:29:26.524Z,sleeper,Brian Thomas Jr.,WR,JAX,longest_reception,11.5,1.76
+2026-12-14T07:29:26.524Z,sleeper,Brian Thomas Jr.,WR,JAX,rec_yds,15.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Brian Thomas Jr.,WR,JAX,receptions,1.5,1.89
+2026-12-14T07:29:26.524Z,sleeper,Germie Bernard,WR,PIT,longest_reception,11.5,1.72
+2026-12-14T07:29:26.524Z,sleeper,Germie Bernard,WR,PIT,rec_yds,19.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Germie Bernard,WR,PIT,receptions,2.5,1.92
+2026-12-14T07:29:26.524Z,sleeper,Nate Boerkircher,TE,JAX,longest_reception,9.5,1.84
+2026-12-14T07:29:26.524Z,sleeper,Nate Boerkircher,TE,JAX,rec_yds,9.5,1.77
+2026-12-14T07:29:26.524Z,sleeper,Nate Boerkircher,TE,JAX,receptions,1.5,2.5
+2026-12-14T07:29:26.524Z,sleeper,Josh Cameron,WR,JAX,anytime_touchdowns,0.5,3.53
+2026-12-14T07:29:26.524Z,sleeper,Josh Cameron,WR,JAX,longest_reception,18.5,1.8
+2026-12-14T07:29:26.524Z,sleeper,Josh Cameron,WR,JAX,rec_yds,37.5,1.8
+2026-12-14T07:29:26.524Z,sleeper,Josh Cameron,WR,JAX,receptions,2.5,1.5
+2026-12-14T07:29:26.524Z,sleeper,Mason Rudolph,QB,PIT,interceptions,0.5,1.59
+2026-12-14T07:29:26.524Z,sleeper,Mason Rudolph,QB,PIT,longest_passing_completion,31.5,1.76
+2026-12-14T07:29:26.524Z,sleeper,Mason Rudolph,QB,PIT,pass_completions,17.5,1.7
+2026-12-14T07:29:26.524Z,sleeper,Mason Rudolph,QB,PIT,pass_att,30.5,1.87
+2026-12-14T07:29:26.524Z,sleeper,Mason Rudolph,QB,PIT,pass_td,0.5,1.42
+2026-12-14T07:29:26.524Z,sleeper,Mason Rudolph,QB,PIT,pass_yds,181.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,DK Metcalf,WR,PIT,longest_reception,19.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,DK Metcalf,WR,PIT,rec_yds,41.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,DK Metcalf,WR,PIT,receptions,3.5,1.94
+2026-12-14T07:29:26.524Z,sleeper,Jakobi Meyers,WR,JAX,anytime_touchdowns,0.5,2.48
+2026-12-14T07:29:26.524Z,sleeper,Jakobi Meyers,WR,JAX,longest_reception,20.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Jakobi Meyers,WR,JAX,rec_yds,53.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Jakobi Meyers,WR,JAX,receptions,4.5,1.67
+2026-12-14T07:29:26.524Z,sleeper,Michael Pittman Jr.,WR,PIT,longest_reception,9.5,1.74
+2026-12-14T07:29:26.524Z,sleeper,Michael Pittman Jr.,WR,PIT,rec_yds,12.5,1.77
+2026-12-14T07:29:26.524Z,sleeper,Michael Pittman Jr.,WR,PIT,receptions,1.5,1.97
+2026-12-14T07:29:26.524Z,sleeper,Rico Dowdle,RB,PIT,longest_rush,10.5,1.94
+2026-12-14T07:29:26.524Z,sleeper,Rico Dowdle,RB,PIT,rec_yds,7.5,1.81
+2026-12-14T07:29:26.524Z,sleeper,Rico Dowdle,RB,PIT,receptions,1.5,1.72
+2026-12-14T07:29:26.524Z,sleeper,Rico Dowdle,RB,PIT,rush_rec_yds,41.5,1.77
+2026-12-14T07:29:26.524Z,sleeper,Rico Dowdle,RB,PIT,rush_yds,30.5,1.76
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,interceptions,0.5,1.66
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,longest_passing_completion,34.5,1.75
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,pass_completions,19.5,1.71
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,pass_rush_yds,241.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,pass_att,33.5,1.87
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,pass_td,1.5,2.02
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,pass_yds,227.5,1.77
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,rush_yds,9.5,1.73
+2026-12-14T07:29:26.524Z,sleeper,Pat Freiermuth,TE,PIT,longest_reception,11.5,1.73
+2026-12-14T07:29:26.524Z,sleeper,Pat Freiermuth,TE,PIT,rec_yds,20.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Pat Freiermuth,TE,PIT,receptions,2.5,1.97
+2026-12-14T07:29:26.524Z,sleeper,Jaylen Warren,RB,PIT,anytime_touchdowns,0.5,2.68
+2026-12-14T07:29:26.524Z,sleeper,Jaylen Warren,RB,PIT,longest_reception,10.5,1.85
+2026-12-14T07:29:26.524Z,sleeper,Jaylen Warren,RB,PIT,longest_rush,11.5,1.77
+2026-12-14T07:29:26.524Z,sleeper,Jaylen Warren,RB,PIT,rec_yds,17.5,1.75
+2026-12-14T07:29:26.524Z,sleeper,Jaylen Warren,RB,PIT,receptions,2.5,1.71
+2026-12-14T07:29:26.524Z,sleeper,Jaylen Warren,RB,PIT,rush_rec_yds,76.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Jaylen Warren,RB,PIT,rush_att,15.5,1.88
+2026-12-14T07:29:26.524Z,sleeper,Jaylen Warren,RB,PIT,rush_yds,54.5,1.8
+2026-12-14T07:29:26.524Z,sleeper,Darnell Washington,TE,PIT,longest_reception,10.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Darnell Washington,TE,PIT,rec_yds,12.5,1.8
+2026-12-14T07:29:26.524Z,sleeper,Darnell Washington,TE,PIT,receptions,1.5,2.09
+2026-12-14T07:29:26.524Z,sleeper,Brenton Strange,TE,JAX,longest_reception,16.5,1.81
+2026-12-14T07:29:26.524Z,sleeper,Brenton Strange,TE,JAX,rec_yds,33.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Brenton Strange,TE,JAX,receptions,3.5,2.02
+2026-12-14T07:29:26.524Z,sleeper,Brian Thomas Jr.,WR,JAX,fantasy_pts,3.6,1.79
+2026-12-14T07:29:26.524Z,sleeper,Germie Bernard,WR,PIT,fantasy_pts,4.8,1.78
+2026-12-14T07:29:26.524Z,sleeper,Germie Bernard,WR,PIT,receiving_targets,4.5,1.94
+2026-12-14T07:29:26.524Z,sleeper,Nate Boerkircher,TE,JAX,fantasy_pts,2.6,1.79
+2026-12-14T07:29:26.524Z,sleeper,Josh Cameron,WR,JAX,fantasy_pts,7.6,1.78
+2026-12-14T07:29:26.524Z,sleeper,DK Metcalf,WR,PIT,fantasy_pts,8.3,1.78
+2026-12-14T07:29:26.524Z,sleeper,DK Metcalf,WR,PIT,receiving_targets,5.5,1.57
+2026-12-14T07:29:26.524Z,sleeper,Jakobi Meyers,WR,JAX,fantasy_pts,11.9,1.78
+2026-12-14T07:29:26.524Z,sleeper,Michael Pittman Jr.,WR,PIT,fantasy_pts,3.2,1.78
+2026-12-14T07:29:26.524Z,sleeper,Rico Dowdle,RB,PIT,fantasy_pts,6.3,1.79
+2026-12-14T07:29:26.524Z,sleeper,Rico Dowdle,RB,PIT,receiving_targets,1.5,1.57
+2026-12-14T07:29:26.524Z,sleeper,Trevor Lawrence,QB,JAX,fantasy_pts,15.7,1.78
+2026-12-14T07:29:26.524Z,sleeper,Pat Freiermuth,TE,PIT,fantasy_pts,4.9,1.8
+2026-12-14T07:29:26.524Z,sleeper,Pat Freiermuth,TE,PIT,receiving_targets,3.5,1.66
+2026-12-14T07:29:26.524Z,sleeper,Pat Freiermuth,TE,PIT,receiving_yards_after_catch,11.5,1.7
+2026-12-14T07:29:26.524Z,sleeper,Darnell Washington,TE,PIT,fantasy_pts,3.1,1.79
+2026-12-14T07:29:26.524Z,sleeper,Darnell Washington,TE,PIT,receiving_targets,2.5,1.91
+2026-12-14T07:29:26.524Z,sleeper,Brenton Strange,TE,JAX,fantasy_pts,7.4,1.79
+2026-12-14T07:29:26.524Z,sleeper,Brenton Strange,TE,JAX,receiving_yards_after_catch,11.5,1.72
+2026-12-14T07:29:26.524Z,sleeper,Ladd McConkey,WR,LAC,longest_reception,22.5,1.82
+2026-12-14T07:29:26.524Z,sleeper,Ladd McConkey,WR,LAC,rec_yds,57.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,Ladd McConkey,WR,LAC,receptions,4.5,1.83
+2026-12-14T07:29:26.524Z,sleeper,Omarion Hampton,RB,LAC,rec_yds,6.5,1.75
+2026-12-14T07:29:26.524Z,sleeper,Omarion Hampton,RB,LAC,receptions,1.5,1.88
+2026-12-14T07:29:26.524Z,sleeper,Omarion Hampton,RB,LAC,rush_rec_yds,71.5,1.77
+2026-12-14T07:29:26.524Z,sleeper,Omarion Hampton,RB,LAC,rush_att,15.5,1.73
+2026-12-14T07:29:26.524Z,sleeper,Omarion Hampton,RB,LAC,rush_yds,61.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,Kaelon Black,RB,SF,rush_yds,31.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Keenan Allen,WR,SF,longest_reception,15.5,1.81
+2026-12-14T07:29:26.524Z,sleeper,Keenan Allen,WR,SF,rec_yds,29.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,Keenan Allen,WR,SF,receptions,2.5,1.54
+2026-12-14T07:29:26.524Z,sleeper,Mike Evans,WR,SF,longest_reception,23.5,1.81
+2026-12-14T07:29:26.524Z,sleeper,Mike Evans,WR,SF,rec_yds,55.5,1.77
+2026-12-14T07:29:26.524Z,sleeper,Mike Evans,WR,SF,receptions,3.5,1.54
+2026-12-14T07:29:26.524Z,sleeper,David Njoku,TE,LAC,longest_reception,12.5,1.8
+2026-12-14T07:29:26.524Z,sleeper,David Njoku,TE,LAC,rec_yds,23.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,David Njoku,TE,LAC,receptions,2.5,1.68
+2026-12-14T07:29:26.524Z,sleeper,Christian McCaffrey,RB,SF,longest_reception,14.5,1.81
+2026-12-14T07:29:26.524Z,sleeper,Christian McCaffrey,RB,SF,rec_yds,33.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,Christian McCaffrey,RB,SF,receptions,3.5,1.58
+2026-12-14T07:29:26.524Z,sleeper,Christian McCaffrey,RB,SF,rush_rec_yds,103.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Christian McCaffrey,RB,SF,rush_yds,64.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,George Kittle,TE,SF,longest_reception,22.5,1.81
+2026-12-14T07:29:26.524Z,sleeper,George Kittle,TE,SF,rec_yds,53.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,George Kittle,TE,SF,receptions,4.5,2.04
+2026-12-14T07:29:26.524Z,sleeper,Deebo Samuel Sr.,WR,SF,longest_reception,16.5,1.75
+2026-12-14T07:29:26.524Z,sleeper,Deebo Samuel Sr.,WR,SF,rec_yds,34.5,1.79
+2026-12-14T07:29:26.524Z,sleeper,Deebo Samuel Sr.,WR,SF,receptions,3.5,1.89
+2026-12-14T07:29:26.524Z,sleeper,Deebo Samuel Sr.,WR,SF,rush_rec_yds,46.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,Deebo Samuel Sr.,WR,SF,rush_yds,8.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,Justin Herbert,QB,LAC,pass_td,1.5,2.52
+2026-12-14T07:29:26.524Z,sleeper,Justin Herbert,QB,LAC,pass_yds,212.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,Justin Herbert,QB,LAC,rush_yds,25.5,1.77
+2026-12-14T07:29:26.524Z,sleeper,Brock Purdy,QB,SF,pass_td,2.5,2.28
+2026-12-14T07:29:26.524Z,sleeper,Brock Purdy,QB,SF,pass_yds,258.5,1.78
+2026-12-14T07:29:26.524Z,sleeper,Brock Purdy,QB,SF,rush_yds,19.5,1.76
+2026-12-14T07:29:26.524Z,sleeper,Ladd McConkey,WR,LAC,fantasy_pts,11.7,1.78
+2026-12-14T07:29:26.524Z,sleeper,Omarion Hampton,RB,LAC,fantasy_pts,11,1.79
+2026-12-14T07:29:26.524Z,sleeper,Keenan Allen,WR,SF,fantasy_pts,6.8,1.79
+2026-12-14T07:29:26.524Z,sleeper,Mike Evans,WR,SF,fantasy_pts,12,1.79
+2026-12-14T07:29:26.524Z,sleeper,David Njoku,TE,LAC,fantasy_pts,5.7,1.79
+2026-12-14T07:29:26.524Z,sleeper,Christian McCaffrey,RB,SF,fantasy_pts,20.4,1.78
+2026-12-14T07:29:26.524Z,sleeper,George Kittle,TE,SF,fantasy_pts,12.3,1.78
+2026-12-14T07:29:26.524Z,sleeper,Deebo Samuel Sr.,WR,SF,fantasy_pts,9.7,1.78
+2026-12-14T07:29:26.524Z,sleeper,Justin Herbert,QB,LAC,fantasy_pts,15,1.78
+2026-12-14T07:29:26.524Z,sleeper,Brock Purdy,QB,SF,fantasy_pts,20.7,1.78
