@@ -194517,3 +194517,96 @@ ts,provider,player,position,team,stat,line,over_mult
 2026-12-27T21:58:06.259Z,sleeper,Jahmyr Gibbs,RB,DET,receiving_targets,5.5,1.79
 2026-12-27T21:58:06.259Z,sleeper,Jahmyr Gibbs,RB,DET,receiving_yards_after_catch,31.5,1.74
 2026-12-27T21:58:06.259Z,sleeper,Jalin Hyatt,WR,NYG,fantasy_pts,1.6,1.79
+2026-12-28T05:22:36.171Z,sleeper,Sam LaPorta,TE,DET,anytime_touchdowns,0.5,1.93
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,interceptions,0.5,1.65
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,longest_passing_completion,35.5,1.82
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,longest_rush,8.5,1.76
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,pass_completions,18.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,pass_rush_yds,241.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,pass_att,31.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,pass_td,1.5,2.16
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,pass_yds,223.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,rush_att,2.5,1.68
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,rush_yds,12.5,1.74
+2026-12-28T05:22:36.171Z,sleeper,Malik Nabers,WR,NYG,anytime_touchdowns,0.5,2.4
+2026-12-28T05:22:36.171Z,sleeper,Malik Nabers,WR,NYG,longest_reception,24.5,1.81
+2026-12-28T05:22:36.171Z,sleeper,Malik Nabers,WR,NYG,rec_yds,69.5,1.77
+2026-12-28T05:22:36.171Z,sleeper,Malik Nabers,WR,NYG,receptions,5.5,1.77
+2026-12-28T05:22:36.171Z,sleeper,Tyrone Tracy Jr.,RB,NYG,longest_rush,9.5,1.81
+2026-12-28T05:22:36.171Z,sleeper,Tyrone Tracy Jr.,RB,NYG,rec_yds,7.5,1.74
+2026-12-28T05:22:36.171Z,sleeper,Tyrone Tracy Jr.,RB,NYG,receptions,1.5,2.06
+2026-12-28T05:22:36.171Z,sleeper,Tyrone Tracy Jr.,RB,NYG,rush_rec_yds,35.5,1.77
+2026-12-28T05:22:36.171Z,sleeper,Tyrone Tracy Jr.,RB,NYG,rush_att,6.5,1.7
+2026-12-28T05:22:36.171Z,sleeper,Tyrone Tracy Jr.,RB,NYG,rush_yds,23.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,anytime_touchdowns,0.5,2.17
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,longest_rush,12.5,1.74
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,rec_yds,9.5,1.81
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,receptions,1.5,1.86
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,rush_rec_yds,63.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,rush_att,12.5,1.68
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,rush_yds,48.5,1.76
+2026-12-28T05:22:36.171Z,sleeper,Isaac TeSlaa,WR,DET,anytime_touchdowns,0.5,2.9
+2026-12-28T05:22:36.171Z,sleeper,Malachi Fields,WR,NYG,longest_reception,20.5,1.8
+2026-12-28T05:22:36.171Z,sleeper,Malachi Fields,WR,NYG,rec_yds,39.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,Malachi Fields,WR,NYG,receptions,2.5,1.65
+2026-12-28T05:22:36.171Z,sleeper,Jameis Winston,QB,NYG,anytime_touchdowns,0.5,3.13
+2026-12-28T05:22:36.171Z,sleeper,Jameis Winston,QB,NYG,rush_att,1.5,1.67
+2026-12-28T05:22:36.171Z,sleeper,Jared Goff,QB,DET,interceptions,0.5,2.08
+2026-12-28T05:22:36.171Z,sleeper,Jared Goff,QB,DET,longest_passing_completion,37.5,1.8
+2026-12-28T05:22:36.171Z,sleeper,Jared Goff,QB,DET,pass_completions,22.5,1.81
+2026-12-28T05:22:36.171Z,sleeper,Jared Goff,QB,DET,pass_att,32.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,Jared Goff,QB,DET,pass_td,2.5,2.42
+2026-12-28T05:22:36.171Z,sleeper,Jared Goff,QB,DET,pass_yds,258.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,Amon-Ra St. Brown,WR,DET,anytime_touchdowns,0.5,1.71
+2026-12-28T05:22:36.171Z,sleeper,Amon-Ra St. Brown,WR,DET,longest_reception,23.5,1.81
+2026-12-28T05:22:36.171Z,sleeper,Amon-Ra St. Brown,WR,DET,rec_yds,70.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,Amon-Ra St. Brown,WR,DET,receptions,6.5,2
+2026-12-28T05:22:36.171Z,sleeper,Isaiah Likely,TE,NYG,anytime_touchdowns,0.5,2.28
+2026-12-28T05:22:36.171Z,sleeper,Isaiah Likely,TE,NYG,longest_reception,19.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Isaiah Likely,TE,NYG,rec_yds,53.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Isaiah Likely,TE,NYG,receptions,4.5,1.71
+2026-12-28T05:22:36.171Z,sleeper,Jameson Williams,WR,DET,anytime_touchdowns,0.5,1.9
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,anytime_touchdowns,0.5,1.2
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,first_touchdown,0.5,3.21
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,longest_reception,15.5,1.81
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,longest_rush,19.5,1.75
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,rec_yds,35.5,1.77
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,receptions,4.5,1.95
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,rush_rec_yds,145.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,rush_att,20.5,1.77
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,rush_yds,104.5,1.77
+2026-12-28T05:22:36.171Z,sleeper,Sam LaPorta,TE,DET,fantasy_pts,12.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,J.J. McCarthy,QB,NYG,fantasy_pts,15.1,1.77
+2026-12-28T05:22:36.171Z,sleeper,Malik Nabers,WR,NYG,receiving_targets,8.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,Malik Nabers,WR,NYG,receiving_yards_after_catch,18.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Tyrone Tracy Jr.,RB,NYG,fantasy_pts,5.3,1.77
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,fantasy_pts,9.9,1.78
+2026-12-28T05:22:36.171Z,sleeper,Cam Skattebo,RB,NYG,receiving_targets,2.5,2.07
+2026-12-28T05:22:36.171Z,sleeper,Malachi Fields,WR,NYG,fantasy_pts,7.3,1.78
+2026-12-28T05:22:36.171Z,sleeper,Malachi Fields,WR,NYG,receiving_targets,4.5,1.74
+2026-12-28T05:22:36.171Z,sleeper,Jared Goff,QB,DET,fantasy_pts,18.6,1.79
+2026-12-28T05:22:36.171Z,sleeper,Amon-Ra St. Brown,WR,DET,fantasy_pts,16.7,1.78
+2026-12-28T05:22:36.171Z,sleeper,Amon-Ra St. Brown,WR,DET,receiving_targets,8.5,1.63
+2026-12-28T05:22:36.171Z,sleeper,Amon-Ra St. Brown,WR,DET,receiving_yards_after_catch,24.5,1.7
+2026-12-28T05:22:36.171Z,sleeper,Isaiah Likely,TE,NYG,fantasy_pts,12.3,1.79
+2026-12-28T05:22:36.171Z,sleeper,Isaiah Likely,TE,NYG,receiving_targets,6.5,1.7
+2026-12-28T05:22:36.171Z,sleeper,Isaiah Likely,TE,NYG,receiving_yards_after_catch,18.5,1.7
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,fantasy_pts,26.2,1.78
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,receiving_targets,5.5,1.79
+2026-12-28T05:22:36.171Z,sleeper,Jahmyr Gibbs,RB,DET,receiving_yards_after_catch,31.5,1.74
+2026-12-28T05:22:36.171Z,sleeper,Jalin Hyatt,WR,NYG,fantasy_pts,1.6,1.79
+2026-12-28T05:22:36.171Z,sleeper,Ja'Kobi Lane,WR,BAL,rec_yds,40.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Ja'Kobi Lane,WR,BAL,receptions,3.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Derrick Henry,RB,BAL,rush_yds,49.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Jacoby Brissett,QB,BAL,pass_yds,239.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Samaje Perine,RB,CIN,rush_yds,34.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Mike Gesicki,TE,CIN,rec_yds,23.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Mark Andrews,TE,BAL,rec_yds,25.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Justice Hill,RB,BAL,rush_yds,37.5,1.77
+2026-12-28T05:22:36.171Z,sleeper,Joe Burrow,QB,CIN,pass_yds,277.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Tee Higgins,WR,CIN,rec_yds,63.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Tee Higgins,WR,CIN,receptions,4.5,1.83
+2026-12-28T05:22:36.171Z,sleeper,Ja'Marr Chase,WR,CIN,rec_yds,84.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Zay Flowers,WR,BAL,rec_yds,76.5,1.78
+2026-12-28T05:22:36.171Z,sleeper,Ja'Kobi Lane,WR,BAL,fantasy_pts,8.4,1.78
+2026-12-28T05:22:36.171Z,sleeper,Tee Higgins,WR,CIN,fantasy_pts,13.7,1.78
